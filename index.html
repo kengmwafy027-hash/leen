@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أزمنة المستقبل — Future Tenses Master</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --bg-pink: #fff9fb;
+      --card-white: #ffffff;
+      --accent-pink: #ec4899;
+      --accent-rose: #db2777;
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-pink);
+      background-image:
+        radial-gradient(at 12% 8%, rgba(236, 72, 153, 0.13) 0px, transparent 48%),
+        radial-gradient(at 88% 14%, rgba(219, 39, 119, 0.11) 0px, transparent 46%),
+        radial-gradient(at 50% 92%, rgba(244, 114, 182, 0.14) 0px, transparent 52%);
+      color: #4a0d26;
+    }
+    .font-en {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .font-formula {
+      font-family: 'JetBrains Mono', monospace;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .luxury-card {
+      background: var(--card-white);
+      border: 1px solid #fbcfe8;
+      box-shadow: 0 12px 30px -14px rgba(219, 39, 119, 0.16);
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-reveal {
+      animation: fadeSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes floatHeart {
+      0% { transform: translateY(0) scale(0.8) rotate(0deg); opacity: 0; }
+      20% { opacity: 0.95; }
+      100% { transform: translateY(-250px) scale(1.35) rotate(18deg); opacity: 0; }
+    }
+    .floating-heart {
+      position: fixed;
+      bottom: 24px;
+      pointer-events: none;
+      z-index: 80;
+      animation: floatHeart 3s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen overflow-x-hidden selection:bg-pink-200 selection:text-rose-950">
+
+  <!-- Toast Notification / Error Boundary -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[90] hidden px-5 py-3 rounded-2xl bg-rose-600 text-white font-bold text-sm shadow-2xl shadow-rose-500/30 flex items-center gap-2 max-w-[92vw]">
+    <span id="toastIcon">💗</span>
+    <span id="toastText">تم النسخ بنجاح!</span>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-pink-200/90 bg-white/90 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center text-white font-en font-extrabold text-base shadow-lg shadow-pink-500/25 shrink-0">
+          FT
+        </div>
+        <div class="truncate">
+          <h1 class="text-sm sm:text-base font-black text-rose-950 truncate">
+            أزمنة المستقبل — Future Tenses Master
+          </h1>
+          <p class="text-[11px] sm:text-xs text-pink-600 font-semibold truncate">
+            الصف الأول ثانوي • الفصل الأول • الوحدة الثانية (The Challenge)
+          </p>
+        </div>
+      </div>
+      <button
+        type="button"
+        id="shareSiteBtn"
+        class="flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl bg-pink-50 hover:bg-pink-100 text-rose-600 border border-pink-200 text-xs font-bold transition shrink-0"
+      >
+        <span>📤</span>
+        <span class="hidden sm:inline">مشاركة الموقع</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- Dedication Banner -->
+    <section class="relative overflow-hidden rounded-3xl p-6 sm:p-8 bg-gradient-to-l from-rose-600 via-pink-500 to-rose-500 text-white shadow-2xl shadow-pink-500/25 border border-pink-300/60 animate-reveal">
+      <div class="absolute -left-14 -top-14 w-60 h-60 bg-white/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -right-12 -bottom-14 w-60 h-60 bg-pink-200/25 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-3 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs font-extrabold">
+            <span>💗</span>
+            <span>إهداء خاص من فجر إلى لين 💗</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black leading-snug">
+            إهداء خاص من فجر إلى لين 💗
+          </h2>
+          <p class="text-sm sm:text-base text-pink-50 leading-relaxed font-medium">
+            موقع متكامل صُمم خصيصاً لتفهمي قاعدة <strong>أزمنة المستقبل</strong> من المنهاج الأردني بوضوح وثقة، وتشاركيها مع أصحابك بأعلى درجات التميز.
+          </p>
+
+          <div id="extraLoveNote" class="hidden pt-1 animate-reveal">
+            <div class="p-4 rounded-2xl bg-white/20 backdrop-blur-md border border-white/35 text-sm text-white leading-relaxed space-y-1">
+              <p class="font-extrabold text-pink-100">رسالة من فجر إلى لين 💌</p>
+              <p>
+                يا لين، أنتِ قدها وقدود وأشطر من أي امتحان. كل تعب اليوم هو علامة كاملة بكرة، وأنا فجر دايماً بجنبك وبفخر فيكِ. 💗🌸
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap lg:flex-col gap-2.5 shrink-0">
+          <button
+            type="button"
+            id="toggleLoveBtn"
+            class="px-5 py-2.5 rounded-xl bg-white text-rose-600 hover:bg-pink-50 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center justify-center gap-2"
+          >
+            <span>💌</span>
+            <span id="loveNoteBtnText">افتحي رسالة حب</span>
+          </button>
+          <button
+            type="button"
+            id="heartsBtn"
+            class="px-5 py-2.5 rounded-xl bg-white/20 hover:bg-white/30 border border-white/35 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2"
+          >
+            <span>💗</span>
+            <span>إطلاق قلوب</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav aria-label="أقسام الموقع" class="grid grid-cols-2 lg:flex lg:flex-wrap gap-2 p-1.5 rounded-2xl bg-pink-100/80 border border-pink-200 w-full lg:w-fit">
+      <button type="button" data-tab="grammar" id="tab-grammar" class="tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+        <span>📘</span><span>الشرح الكامل</span>
+      </button>
+      <button type="button" data-tab="exercises" id="tab-exercises" class="tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+        <span>📖</span><span>حلول تمارين الكتاب</span>
+      </button>
+      <button type="button" data-tab="quiz" id="tab-quiz" class="tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+        <span>🎯</span><span>اختبر نفسك (50 سؤال)</span>
+      </button>
+      <button type="button" data-tab="vocab" id="tab-vocab" class="tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+        <span>📚</span><span>قاموس الكلمات الصعبة</span>
+      </button>
+    </nav>
+
+    <!-- TAB 1: GRAMMAR -->
+    <section id="panel-grammar" class="space-y-6 animate-reveal">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-black text-rose-950">الشرح الكامل لأزمنة المستقبل السبعة</h3>
+          <p class="text-sm text-rose-700/80 font-medium">الصيغة (مثبت / نفي / سؤال)، الاستخدام، الدلائل المفتاحية، وأمثلة مترجمة.</p>
+        </div>
+        <button type="button" id="goToExercisesBtn" class="px-5 py-2.5 rounded-xl bg-gradient-to-l from-pink-500 to-rose-600 text-white text-sm font-bold shadow-lg shadow-pink-500/20 hover:opacity-95 transition w-fit">
+          انتقل لحلول تمارين الكتاب ←
+        </button>
+      </div>
+
+      <div id="grammarCardsGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+
+      <!-- Golden Comparisons -->
+      <div class="space-y-4 pt-2">
+        <h3 class="text-xl font-black text-rose-950 flex items-center gap-2">
+          <span>✨</span><span>مقارنات ذهبية وملاحظات امتحان</span>
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="luxury-card rounded-3xl p-5 space-y-2.5">
+            <h4 class="font-extrabold text-rose-700 text-base">Will مقابل Going to</h4>
+            <p class="text-xs sm:text-sm text-rose-950 leading-relaxed">
+              <span class="font-formula font-bold text-pink-600">will + V1</span>: قرار عفوي لحظة الكلام أو توقع بدون دليل (<span class="font-formula">I think</span>).<br />
+              <span class="font-formula font-bold text-rose-600">going to + V1</span>: خطة مسبقة أو توقع مبني على دليل واضح نراه الآن.
+            </p>
+          </div>
+          <div class="luxury-card rounded-3xl p-5 space-y-2.5">
+            <h4 class="font-extrabold text-rose-700 text-base">Future Continuous مقابل Future Perfect</h4>
+            <p class="text-xs sm:text-sm text-rose-950 leading-relaxed">
+              <span class="font-formula font-bold text-pink-600">will be + V-ing</span>: حدث مستمر في وقت محدد (<span class="font-formula">at 5 p.m.</span>).<br />
+              <span class="font-formula font-bold text-rose-600">will have + V3</span>: حدث يكتمل قبل موعد محدد (<span class="font-formula">by 2050</span>).
+            </p>
+          </div>
+          <div class="luxury-card rounded-3xl p-5 space-y-2.5">
+            <h4 class="font-extrabold text-rose-700 text-base">Stative Verbs &amp; Passive</h4>
+            <p class="text-xs sm:text-sm text-rose-950 leading-relaxed">
+              أفعال الحالة (<span class="font-formula">be, have, know</span>) لا تقبل <span class="font-formula">ing</span> حتى مع <span class="font-formula">for</span>. والمبني للمجهول يستخدم <span class="font-formula">will be / will have been + V3</span>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Reference Table -->
+      <div class="luxury-card rounded-3xl p-5 sm:p-6 space-y-3">
+        <h4 class="font-extrabold text-lg text-rose-950">جدول مرجعي سريع (Quick Reference)</h4>
+        <div class="overflow-x-auto">
+          <table class="w-full text-right text-xs sm:text-sm border-collapse">
+            <thead>
+              <tr class="bg-pink-50 text-rose-800 border-b border-pink-200">
+                <th class="p-3 font-extrabold">الزمن</th>
+                <th class="p-3 font-extrabold">الصيغة المثبتة</th>
+                <th class="p-3 font-extrabold">أبرز الدلائل</th>
+              </tr>
+            </thead>
+            <tbody id="quickRefBody" class="divide-y divide-pink-100 text-rose-950"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: TEXTBOOK EXERCISES -->
+    <section id="panel-exercises" class="hidden space-y-6 animate-reveal">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-black text-rose-950">حلول تمارين الكتاب المدرسية (12 جملة)</h3>
+          <p class="text-sm text-rose-700/80 font-medium">اضغطي «إظهار الحل والشرح» لرؤية الترجمة، سبب الاختيار، سبب استبعاد الخيار الآخر، والكلمات الصعبة.</p>
+        </div>
+        <button type="button" id="revealAllBtn" class="px-4 py-2.5 rounded-xl bg-pink-100 hover:bg-pink-200 text-rose-700 text-xs sm:text-sm font-bold transition w-fit">
+          إظهار جميع الحلول 👁️
+        </button>
+      </div>
+      <div id="exercisesGrid" class="space-y-4"></div>
+    </section>
+
+    <!-- TAB 3: QUIZ (50 MCQs) -->
+    <section id="panel-quiz" class="hidden space-y-6 animate-reveal">
+      <div class="luxury-card rounded-3xl p-4 sm:p-6 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <h3 class="text-xl sm:text-2xl font-black text-rose-950 flex items-center gap-2 flex-wrap">
+              <span>اختبر نفسك (50 سؤال دوائر)</span>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-pink-100 text-rose-600">A / B / C / D</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-rose-700/80 font-medium">فلترة حسب الزمن والمستوى، عدّاد فوري، ترجمة، شرح مفصل، وكلمات صعبة بعد كل سؤال.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs sm:text-sm font-bold">
+              ✅ صح: <span id="scoreCorrect" class="font-en">0</span>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs sm:text-sm font-bold">
+              ❌ خطأ: <span id="scoreWrong" class="font-en">0</span>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-pink-50 border border-pink-200 text-pink-700 text-xs sm:text-sm font-bold">
+              ⏳ المتبقي: <span id="scoreRemaining" class="font-en">50</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <span class="text-xs font-extrabold text-rose-800">تصفية حسب الزمن:</span>
+            <div class="flex items-center gap-2">
+              <button type="button" id="copyScoreBtn" class="px-3.5 py-1.5 rounded-xl bg-pink-50 hover:bg-pink-100 border border-pink-200 text-rose-600 text-xs font-bold transition">
+                📋 نسخ النتيجة
+              </button>
+              <button type="button" id="resetQuizBtn" class="px-3.5 py-1.5 rounded-xl bg-pink-100 hover:bg-pink-200 text-rose-700 text-xs font-bold transition">
+                إعادة الاختبار ↺
+              </button>
+            </div>
+          </div>
+          <div id="tenseFilterPills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-pink-100">
+          <span class="text-xs font-extrabold text-rose-800">المستوى:</span>
+          <div id="difficultyFilterPills" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="flex justify-between text-xs font-bold text-rose-600">
+            <span id="progressText">السؤال 1 من 50</span>
+            <span id="progressPercent" class="font-en">0%</span>
+          </div>
+          <div class="w-full h-3 rounded-full bg-pink-100 overflow-hidden">
+            <div id="progressBar" class="h-full bg-gradient-to-l from-pink-500 to-rose-600 transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="quizCardContainer" class="luxury-card rounded-3xl p-6 sm:p-8 space-y-6"></div>
+      <div id="quizSummaryContainer" class="hidden luxury-card rounded-3xl p-6 sm:p-8 space-y-6 text-center animate-reveal"></div>
+    </section>
+
+    <!-- TAB 4: VOCABULARY -->
+    <section id="panel-vocab" class="hidden space-y-6 animate-reveal">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-black text-rose-950">قاموس الكلمات الصعبة</h3>
+          <p class="text-sm text-rose-700/80 font-medium">ابحثي بالعربي أو الإنجليزي أو اللفظ (IPA).</p>
+        </div>
+        <input
+          type="search"
+          id="vocabSearch"
+          placeholder="ابحثي عن كلمة..."
+          class="w-full sm:w-80 px-4 py-2.5 rounded-xl bg-white border border-pink-300 text-sm text-rose-950 placeholder:text-pink-400 focus:outline-none focus:ring-2 focus:ring-pink-400"
+        />
+      </div>
+      <div id="vocabGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 py-8 mt-6 border-t border-pink-200/80 text-center space-y-1.5">
+    <p class="text-base font-extrabold text-rose-600">صُنع بكل حب من فجر إلى لين 💗</p>
+    <p class="text-xs text-pink-500 font-semibold">أزمنة المستقبل — Future Tenses Master • المنهاج الأردني</p>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Safe Toast & Global Error Boundary
+      let toastTimer = null;
+      function showToast(msg, icon = '💗') {
+        const el = document.getElementById('toast');
+        const txt = document.getElementById('toastText');
+        const ic = document.getElementById('toastIcon');
+        if (!el || !txt || !ic) return;
+        ic.textContent = icon;
+        txt.textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
+      }
+
+      window.addEventListener('error', (ev) => {
+        showToast('تنبيه: تم منع خطأ برمجي غير متوقع', '⚠️');
+        if (ev && ev.message) console.warn(ev.message);
+      });
+
+      function copyToClipboard(text, okMsg) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => showToast(okMsg, '📋')).catch(() => fallbackCopy(text, okMsg));
+          } else {
+            fallbackCopy(text, okMsg);
+          }
+        } catch (_) {
+          fallbackCopy(text, okMsg);
+        }
+      }
+
+      function fallbackCopy(text, okMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        document.body.removeChild(ta);
+        showToast(okMsg, '📋');
+      }
+
+      // 7 Future Tenses Data
+      const tensesData = [
+        {
+          name: 'Present Simple for Future',
+          ar: 'المضارع البسيط للمستقبل',
+          aff: 'Subject + V1 (s/es)',
+          neg: "Subject + don't / doesn't + V1",
+          q: 'Do / Does + Subject + V1?',
+          usage: 'جداول زمنية ثابتة ومواعيد رسمية (قطارات، طائرات، امتحانات، محلات).',
+          markers: 'timetables, schedules, opens at, leaves at',
+          example: 'The train to Aqaba leaves at 7:30 a.m.',
+          exampleAr: 'يغادر القطار إلى العقبة الساعة 7:30 صباحاً.',
+        },
+        {
+          name: 'Present Continuous for Future',
+          ar: 'المضارع المستمر للمستقبل',
+          aff: 'Subject + am/is/are + V-ing',
+          neg: "Subject + am not / isn't / aren't + V-ing",
+          q: 'Am/Is/Are + Subject + V-ing?',
+          usage: 'ترتيبات شخصية مؤكدة وحجوزات مسبقة مع أشخاص أو جهات.',
+          markers: 'booked, arranged, tickets, tonight',
+          example: "I'm seeing Ahmad tonight for dinner.",
+          exampleAr: 'سأقابل أحمد الليلة على العشاء.',
+        },
+        {
+          name: 'Future Simple (will)',
+          ar: 'المستقبل البسيط (will)',
+          aff: 'Subject + will + V1',
+          neg: "Subject + won't + V1",
+          q: 'Will + Subject + V1?',
+          usage: 'قرار عفوي لحظة الكلام، وعد، عرض مساعدة، أو توقع بدون دليل.',
+          markers: 'I think, probably, promise, wait',
+          example: "I don't think we will need passwords.",
+          exampleAr: 'لا أعتقد أننا سنحتاج إلى كلمات مرور.',
+        },
+        {
+          name: 'Future Simple (going to)',
+          ar: 'المستقبل البسيط (going to)',
+          aff: 'Subject + am/is/are + going to + V1',
+          neg: "Subject + isn't/aren't + going to + V1",
+          q: 'Am/Is/Are + Subject + going to + V1?',
+          usage: 'خطط أو نوايا مسبقة، وتوقعات مبنية على دليل واضح نراه الآن.',
+          markers: 'decided, planned, dark clouds, look',
+          example: 'Look at those black clouds! It is going to rain.',
+          exampleAr: 'انظر إلى الغيوم السوداء! ستمطر.',
+        },
+        {
+          name: 'Future Continuous',
+          ar: 'المستقبل المستمر',
+          aff: 'Subject + will be + V-ing',
+          neg: "Subject + won't be + V-ing",
+          q: 'Will + Subject + be + V-ing?',
+          usage: 'حدث سيكون مستمراً في وقت محدد في المستقبل أو أمر روتيني.',
+          markers: 'at 5 p.m. tomorrow, this time next week, in a few decades',
+          example: 'They will be presenting their ideas tomorrow at 5 p.m.',
+          exampleAr: 'سيكونون يعرضون أفكارهم غداً الساعة 5 مساءً.',
+        },
+        {
+          name: 'Future Perfect',
+          ar: 'المستقبل التام',
+          aff: 'Subject + will have + V3',
+          neg: "Subject + won't have + V3",
+          q: 'Will + Subject + have + V3?',
+          usage: 'حدث سيكتمل وينتهي قبل نقطة أو موعد محدد في المستقبل.',
+          markers: 'by 2050, by Friday, by the end of',
+          example: "By Friday, I will have finished this essay.",
+          exampleAr: 'بحلول الجمعة، سأكون قد أنهيت هذا المقال.',
+        },
+        {
+          name: 'Future Perfect Continuous',
+          ar: 'المستقبل التام المستمر',
+          aff: 'Subject + will have been + V-ing',
+          neg: "Subject + won't have been + V-ing",
+          q: 'Will + Subject + have been + V-ing?',
+          usage: 'التركيز على مدة استمرار حدث حتى وقت معين في المستقبل.',
+          markers: 'by the time + for + duration',
+          example: 'They will have been working for 70 years.',
+          exampleAr: 'سيكونون قد عملوا لمدة 70 عاماً.',
+        },
+      ];
+
+      // 12 Textbook Exercises
+      const textbookItems = [
+        { id: 1, prompt: 'By 2050, software will be able / will have been able to predict traffic jams.', chosen: 'will have been able', rejected: 'will be able', ar: 'بحلول عام 2050، ستكون البرمجيات قد أصبحت قادرة على التنبؤ بالأزمات المرورية.', whyChosen: 'وجود By 2050 يفرض المستقبل التام (will have + V3)، وbe فعل حالة.', whyRejected: 'المستقبل البسيط لا يبرز اكتمال القدرة بحلول 2050.', vocab: ['software: برمجيات', 'predict: يتنبأ', 'traffic jams: أزمات مرورية'] },
+        { id: 2, prompt: "In a few years, tablets won't exist anymore. They will be / will have been replaced by smartwatches.", chosen: 'will have been', rejected: 'will be', ar: 'في غضون بضع سنوات، لن توجد الأجهزة اللوحية. سيكون قد تم استبدالها بالساعات الذكية.', whyChosen: 'مبني للمجهول تام (will have been + V3) لأن الاستبدال اكتمل.', whyRejected: 'will be لا يعكس اكتمال الاستبدال قبل زوال الأجهزة.', vocab: ['exist: توجد', 'replaced: تم استبدالها', 'smartwatches: ساعات ذكية'] },
+        { id: 3, prompt: "By the time today's young people retire, they will be working / will have been working for 70 years.", chosen: 'will have been working', rejected: 'will be working', ar: 'بحلول وقت تقاعد شباب اليوم، سيكونون قد عملوا لمدة 70 عاماً.', whyChosen: 'By the time مع مدة for 70 years يدل على المستقبل التام المستمر.', whyRejected: 'will be working يصف لحظة فقط دون إبراز طول المدة.', vocab: ['retire: يتقاعد', 'by the time: بحلول الوقت الذي'] },
+        { id: 4, prompt: "I don't think we will need / are going to need passwords, as computers will be able to recognize our faces.", chosen: 'will need', rejected: 'are going to need', ar: 'لا أعتقد أننا سنحتاج كلمات مرور، لأن الحواسيب ستتعرف على وجوهنا.', whyChosen: "عبارة I don't think تدل على رأي وتوقع شخصي بدون دليل.", whyRejected: 'going to تحتاج دليلاً حسياً أو خطة مسبقة.', vocab: ['passwords: كلمات مرور', 'recognize: يتعرف على'] },
+        { id: 5, prompt: 'In a few decades, everyone will be growing / will have been growing their own food.', chosen: 'will be growing', rejected: 'will have been growing', ar: 'في غضون بضعة عقود، سيكون الجميع يزرعون طعامهم الخاص.', whyChosen: 'حدث مستمر كوضع سائد بدون مدة محددة بـ for.', whyRejected: 'لا يوجد for + مدة أو موعد انتهاء بـ by.', vocab: ['decades: عقود', 'growing: يزرعون'] },
+        { id: 6, prompt: 'Will we be living / have lived longer in the future?', chosen: 'be living', rejected: 'have lived', ar: 'هل سنستمر في العيش لفترة أطول في المستقبل؟', whyChosen: 'سؤال عن استمرارية الحياة مستقبلاً بدون by.', whyRejected: 'have lived يتطلب موعداً يكتمل قبله الحدث.', vocab: ['longer: لفترة أطول'] },
+        { id: 7, prompt: "I won't be finishing / have finished this essay in time to hand it in by Friday.", chosen: 'have finished', rejected: 'be finishing', ar: 'لن أكون قد أنهيت هذا المقال في الوقت المناسب لتسليمه بحلول الجمعة.', whyChosen: 'by Friday دليل مباشر على اكتمال المقال قبل الجمعة.', whyRejected: 'be finishing لا يعبر عن الإنجاز قبل الموعد.', vocab: ['essay: مقال', 'hand in: يسلّم'] },
+        { id: 8, prompt: 'We will have had / have this computer for four years this year.', chosen: 'will have had', rejected: 'have', ar: 'سيكون قد مرّ على امتلاكنا لهذا الكمبيوتر أربع سنوات هذا العام.', whyChosen: 'have بمعنى يمتلك فعل حالة لا يقبل ing فنختار Future Perfect.', whyRejected: 'المضارع البسيط لا يعبر عن تراكم المدة حتى نهاية العام.', vocab: ['for four years: لمدة أربع سنوات'] },
+        { id: 9, prompt: "My dad won't be / won't have been eating meat for 10 years today.", chosen: "won't have been", rejected: "won't be", ar: 'سيكون والدي قد توقف عن أكل اللحوم لمدة 10 سنوات حتى اليوم.', whyChosen: 'المدة for 10 years مع today تعطي Future Perfect Continuous.', whyRejected: "won't be لا يبرز مدة العشر سنوات.", vocab: ['meat: لحم'] },
+        { id: 10, prompt: 'They will be presenting / present their ideas tomorrow at 5 p.m.', chosen: 'will be presenting', rejected: 'present', ar: 'سيكونون يعرضون أفكارهم غداً الساعة 5 مساءً.', whyChosen: 'تحديد ساعة دقيقة في المستقبل = Future Continuous.', whyRejected: 'present للمواعيد الرسمية المجدولة فقط.', vocab: ['presenting: يعرضون', 'ideas: أفكار'] },
+        { id: 11, prompt: "It's probable that I'll be buying / have bought my first driverless car by 2050.", chosen: 'have bought', rejected: 'be buying', ar: 'من المحتمل أنني سأكون قد اشتريت أول سيارة ذاتية القيادة بحلول 2050.', whyChosen: 'by 2050 يدل على اكتمال الشراء قبل ذلك العام.', whyRejected: 'be buying يصف استمرارية لا تناسب معنى الشراء المنجز.', vocab: ['probable: محتمل', 'driverless: ذاتية القيادة'] },
+        { id: 12, prompt: "3D printing is going to / will become immensely popular in 20 years' time.", chosen: 'will', rejected: 'is going to', ar: 'الطباعة ثلاثية الأبعاد ستصبح شائعة بشكل هائل في غضون 20 عاماً.', whyChosen: 'توقع بعيد المدى بدون دليل حسي مباشر الآن.', whyRejected: 'is going to تتطلب دليلاً حالياً أو خطة شخصية.', vocab: ['3D printing: طباعة ثلاثية الأبعاد', 'immensely: بشكل هائل', 'popular: شائع'] },
+      ];
+
+      // 50 Real Unique MCQ Questions
+      const quizQuestions = [
+        // Present Simple (1-6)
+        { id: 1, category: 'Present Simple', difficulty: 'سهل', sentence: 'The train to Aqaba _____ at 7:30 a.m. tomorrow.', options: ['leaves', 'will leave', 'is leaving', 'will have left'], correct: 0, ar: 'يغادر القطار إلى العقبة الساعة 7:30 صباحاً غداً.', exp: 'مواعيد القطارات جداول ثابتة فنستخدم المضارع البسيط.', vocab: ['train: قطار', 'leaves: يغادر'] },
+        { id: 2, category: 'Present Simple', difficulty: 'سهل', sentence: 'The shop _____ at 8 a.m. every day.', options: ['will open', 'opens', 'is opening', 'will have opened'], correct: 1, ar: 'يفتح المحل الساعة 8 صباحاً كل يوم.', exp: 'ساعات العمل اليومية الثابتة = Present Simple.', vocab: ['shop: محل', 'opens: يفتح'] },
+        { id: 3, category: 'Present Simple', difficulty: 'متوسط', sentence: 'The final exam _____ in twenty minutes.', options: ['will start', 'starts', 'will have started', 'is going to starting'], correct: 1, ar: 'يبدأ الامتحان النهائي خلال عشرين دقيقة.', exp: 'مواعيد الامتحانات رسمية ومجدولة.', vocab: ['final exam: امتحان نهائي'] },
+        { id: 4, category: 'Present Simple', difficulty: 'متوسط', sentence: 'What time _____ the flight from London arrive?', options: ['does', 'will', 'is', 'has'], correct: 0, ar: 'في أي وقت تصل الرحلة القادمة من لندن؟', exp: 'السؤال عن جدول رحلة طيران يستخدم does مع المفرد.', vocab: ['flight: رحلة جوية', 'arrive: يصل'] },
+        { id: 5, category: 'Present Simple', difficulty: 'متوسط', sentence: 'The semester _____ on September 1st.', options: ['begins', 'is beginning', 'will have begun', 'will be beginning'], correct: 0, ar: 'يبدأ الفصل الدراسي في الأول من سبتمبر.', exp: 'التقويم الأكاديمي جدول ثابت.', vocab: ['semester: فصل دراسي'] },
+        { id: 6, category: 'Present Simple', difficulty: 'سهل', sentence: 'The museum _____ at 5 p.m. tonight.', options: ['will close', 'is closing', 'closes', 'will have closed'], correct: 2, ar: 'يغلق المتحف الساعة 5 مساءً الليلة.', exp: 'مواعيد الإغلاق الرسمية = Present Simple.', vocab: ['museum: متحف', 'closes: يغلق'] },
+
+        // Present Continuous (7-12)
+        { id: 7, category: 'Present Continuous', difficulty: 'سهل', sentence: 'I have booked the tickets. We _____ to Dubai on Friday.', options: ['will fly', 'are flying', 'fly', 'will have flown'], correct: 1, ar: 'حجزت التذاكر. سنسافر إلى دبي يوم الجمعة.', exp: 'حجز التذاكر يدل على ترتيب شخصي مؤكد.', vocab: ['booked: حجز', 'tickets: تذاكر'] },
+        { id: 8, category: 'Present Continuous', difficulty: 'سهل', sentence: "I can't come tonight; I _____ Ahmad for dinner.", options: ['am seeing', 'will see', 'see', 'will have seen'], correct: 0, ar: 'لا أستطيع الحضور الليلة؛ سأقابل أحمد للعشاء.', exp: 'اتفاق مسبق مع شخص آخر = Present Continuous.', vocab: ['tonight: الليلة', 'dinner: عشاء'] },
+        { id: 9, category: 'Present Continuous', difficulty: 'متوسط', sentence: 'She _____ the dentist at 4 p.m.; she made an appointment.', options: ['visits', 'will visit', 'is visiting', 'will have visited'], correct: 2, ar: 'ستزور طبيب الأسنان الساعة 4؛ لديها موعد.', exp: 'وجود موعد محجوز مسبقاً.', vocab: ['dentist: طبيب أسنان', 'appointment: موعد'] },
+        { id: 10, category: 'Present Continuous', difficulty: 'متوسط', sentence: 'My parents _____ a family dinner this weekend.', options: ['are hosting', 'host', 'will have hosted', 'hosted'], correct: 0, ar: 'سيستضيف والداي عشاءً عائلياً نهاية الأسبوع.', exp: 'ترتيب عائلي مخطط له.', vocab: ['hosting: يستضيفون'] },
+        { id: 11, category: 'Present Continuous', difficulty: 'متقدم', sentence: 'What _____ you _____ this evening?', options: ['will / do', 'are / doing', 'do / do', 'have / done'], correct: 1, ar: 'ماذا ستفعل هذا المساء؟', exp: 'سؤال شائع عن خطط وترتيبات المساء.', vocab: ['evening: مساء'] },
+        { id: 12, category: 'Present Continuous', difficulty: 'متوسط', sentence: 'He _____ into his flat on Monday; movers are booked.', options: ['will move', 'is moving', 'moves', 'will have moved'], correct: 1, ar: 'سينتقل إلى شقته يوم الإثنين؛ تم حجز النقل.', exp: 'حجز شركة النقل يؤكد الترتيب.', vocab: ['movers: شركة نقل'] },
+
+        // Will & Going to (13-22)
+        { id: 13, category: 'Will & Going to', difficulty: 'سهل', sentence: 'Look at those dark clouds! It _____ soon.', options: ['will rain', 'is going to rain', 'rains', 'will have rained'], correct: 1, ar: 'انظر إلى الغيوم الداكنة! ستمطر قريباً.', exp: 'دليل حسي واضح الآن = going to.', vocab: ['clouds: غيوم', 'soon: قريباً'] },
+        { id: 14, category: 'Will & Going to', difficulty: 'سهل', sentence: 'Wait! That bag is heavy. I _____ you carry it.', options: ['am going to help', 'will help', 'help', 'will have helped'], correct: 1, ar: 'انتظر! الحقيبة ثقيلة. سأساعدك في حملها.', exp: 'قرار عفوي سريع مع Wait! = will.', vocab: ['heavy: ثقيل', 'carry: يحمل'] },
+        { id: 15, category: 'Will & Going to', difficulty: 'سهل', sentence: "I don't think we _____ passwords in the future.", options: ['are going to need', 'will need', 'need', 'are needing'], correct: 1, ar: 'لا أعتقد أننا سنحتاج كلمات مرور في المستقبل.', exp: "I don't think = توقع بدون دليل مباشر.", vocab: ['passwords: كلمات مرور'] },
+        { id: 16, category: 'Will & Going to', difficulty: 'متوسط', sentence: 'Watch out! You _____ that glass off the table.', options: ['will knock', 'are going to knock', 'knock', 'will have knocked'], correct: 1, ar: 'انتبه! ستوقع الكأس عن الطاولة.', exp: 'تحذير مبني على مشهد أمامنا الآن.', vocab: ['watch out: انتبه'] },
+        { id: 17, category: 'Will & Going to', difficulty: 'سهل', sentence: 'I have decided I _____ medicine at university.', options: ['will study', 'am going to study', 'study', 'will be studying'], correct: 1, ar: 'قررت أن أدرس الطب في الجامعة.', exp: 'قرار ونية مسبقة = going to.', vocab: ['decided: قرر', 'medicine: الطب'] },
+        { id: 18, category: 'Will & Going to', difficulty: 'متوسط', sentence: "I promise I _____ your secret to anyone.", options: ["am not going to tell", "won't tell", "don't tell", "won't be telling"], correct: 1, ar: 'أعدك أنني لن أخبر أحداً بسرك.', exp: 'الوعود تستخدم will / won\'t.', vocab: ['promise: يعد', 'secret: سر'] },
+        { id: 19, category: 'Will & Going to', difficulty: 'متوسط', sentence: 'In my opinion, Jordan _____ a leader in green energy.', options: ['is going to be', 'will be', 'is being', 'will have been'], correct: 1, ar: 'في رأيي، سيكون الأردن رائداً في الطاقة الخضراء.', exp: 'رأي شخصي وتوقع عام = will.', vocab: ['opinion: رأي', 'green energy: طاقة خضراء'] },
+        { id: 20, category: 'Will & Going to', difficulty: 'متوسط', sentence: 'The phone is ringing! — Okay, I _____ it.', options: ['am going to answer', 'will answer', 'answer', 'am answering'], correct: 1, ar: 'الهاتف يرن! — حسناً، سأرد.', exp: 'استجابة فورية عفوية = will.', vocab: ['ringing: يرن'] },
+        { id: 21, category: 'Will & Going to', difficulty: 'متقدم', sentence: "3D printing _____ immensely popular in 20 years' time.", options: ['is going to become', 'will become', 'becomes', 'is becoming'], correct: 1, ar: 'الطباعة ثلاثية الأبعاد ستصبح شائعة جداً خلال 20 عاماً.', exp: 'تمرين الكتاب #12: توقع بعيد بدون دليل حسي.', vocab: ['immensely: بشكل هائل'] },
+        { id: 22, category: 'Will & Going to', difficulty: 'سهل', sentence: 'Dad looks furious. He _____ no to our request.', options: ['will say', 'is going to say', 'says', 'will have said'], correct: 1, ar: 'يبدو أبي غاضباً جداً. سيقول لا لطلبنا.', exp: 'دليل واضح على وجهه الآن.', vocab: ['furious: غاضب جداً', 'request: طلب'] },
+
+        // Future Continuous (23-29)
+        { id: 23, category: 'Future Continuous', difficulty: 'سهل', sentence: 'They _____ their ideas tomorrow at 5 p.m.', options: ['will be presenting', 'present', 'will have presented', 'presented'], correct: 0, ar: 'سيكونون يعرضون أفكارهم غداً الساعة 5 مساءً.', exp: 'وقت محدد في المستقبل = Future Continuous.', vocab: ['presenting: يعرضون'] },
+        { id: 24, category: 'Future Continuous', difficulty: 'سهل', sentence: 'This time next week, I _____ on the beach.', options: ['will relax', 'will be relaxing', 'relax', 'will have relaxed'], correct: 1, ar: 'في مثل هذا الوقت الأسبوع القادم، سأكون مسترخياً على الشاطئ.', exp: 'This time next week دليل مباشر.', vocab: ['beach: شاطئ'] },
+        { id: 25, category: 'Future Continuous', difficulty: 'متوسط', sentence: 'In a few decades, everyone _____ their own food.', options: ['will be growing', 'will have been growing', 'grows', 'grew'], correct: 0, ar: 'في غضون عقود، سيزرع الجميع طعامهم.', exp: 'تمرين الكتاب #5: وضع مستمر دون مدة for.', vocab: ['decades: عقود'] },
+        { id: 26, category: 'Future Continuous', difficulty: 'متوسط', sentence: "Don't call at 8 p.m.; I _____ for my exam.", options: ['will have studied', 'will be studying', 'study', 'will have been studying'], correct: 1, ar: 'لا تتصل الساعة 8؛ سأكون أدرس لامتحاني.', exp: 'حدث مستمر في ساعة محددة.', vocab: ['exam: امتحان'] },
+        { id: 27, category: 'Future Continuous', difficulty: 'متوسط', sentence: 'Will we _____ longer in the future?', options: ['have lived', 'be living', 'live been', 'living'], correct: 1, ar: 'هل سنعيش لفترة أطول في المستقبل؟', exp: 'تمرين الكتاب #6.', vocab: ['longer: أطول'] },
+        { id: 28, category: 'Future Continuous', difficulty: 'سهل', sentence: 'At midnight, most people _____ soundly.', options: ['will be sleeping', 'will have slept', 'sleep', 'slept'], correct: 0, ar: 'عند منتصف الليل، سيكون معظم الناس نائمين بعمق.', exp: 'At midnight = Future Continuous.', vocab: ['midnight: منتصف الليل'] },
+        { id: 29, category: 'Future Continuous', difficulty: 'متقدم', sentence: 'I _____ the professor at the seminar tomorrow anyway.', options: ['will be seeing', 'will have seen', 'will have been seeing', 'saw'], correct: 0, ar: 'سأرى الأستاذ في الندوة غداً على أي حال.', exp: 'حدث روتيني متوقع.', vocab: ['seminar: ندوة'] },
+
+        // Future Perfect (30-37)
+        { id: 30, category: 'Future Perfect', difficulty: 'سهل', sentence: "By the end of the year, I _____ my license.", options: ['will be getting', 'will have got', 'get', 'will have been getting'], correct: 1, ar: 'بحلول نهاية العام، سأكون قد حصلت على الرخصة.', exp: 'By the end of = Future Perfect.', vocab: ['license: رخصة'] },
+        { id: 31, category: 'Future Perfect', difficulty: 'سهل', sentence: "I won't _____ this essay in time by Friday.", options: ['be finishing', 'have finished', 'finish been', 'finishing'], correct: 1, ar: 'لن أكون قد أنهيت المقال قبل الجمعة.', exp: 'تمرين الكتاب #7.', vocab: ['essay: مقال'] },
+        { id: 32, category: 'Future Perfect', difficulty: 'سهل', sentence: "It's probable I'll _____ a driverless car by 2050.", options: ['be buying', 'have bought', 'buy', 'bought'], correct: 1, ar: 'من المحتمل أن أكون قد اشتريت سيارة ذاتية القيادة بحلول 2050.', exp: 'تمرين الكتاب #11.', vocab: ['probable: محتمل'] },
+        { id: 33, category: 'Future Perfect', difficulty: 'متوسط', sentence: 'By next month, they _____ the new bridge.', options: ['will be building', 'will have built', 'build', 'are building'], correct: 1, ar: 'بحلول الشهر القادم، سيكونون قد بنوا الجسر.', exp: 'اكتمال البناء قبل الشهر القادم.', vocab: ['bridge: جسر'] },
+        { id: 34, category: 'Future Perfect', difficulty: 'متوسط', sentence: 'She _____ all ten chapters before Monday.', options: ['will have read', 'will be reading', 'reads', 'will have been reading'], correct: 0, ar: 'ستكون قد قرأت الفصول العشرة قبل الإثنين.', exp: 'إنجاز كامل قبل موعد مستقبلي.', vocab: ['chapters: فصول'] },
+        { id: 35, category: 'Future Perfect', difficulty: 'متوسط', sentence: 'By the time you arrive, the bus _____ already _____.', options: ['will / have left', 'will / be leaving', 'is / leaving', 'does / leave'], correct: 0, ar: 'عند وصولك، سيكون الباص قد غادر بالفعل.', exp: 'اكتمال المغادرة قبل الوصول.', vocab: ['arrive: يصل'] },
+        { id: 36, category: 'Future Perfect', difficulty: 'متقدم', sentence: 'Will scientists _____ a cure by 2040?', options: ['be finding', 'have found', 'find', 'have been finding'], correct: 1, ar: 'هل سيكون العلماء قد وجدوا علاجاً بحلول 2040؟', exp: 'سؤال عن اكتمال اكتشاف قبل 2040.', vocab: ['cure: علاج'] },
+        { id: 37, category: 'Future Perfect', difficulty: 'متوسط', sentence: 'By 6 p.m., Mum _____ dinner.', options: ['will be cooking', 'will have cooked', 'cooks', 'will have been cooking'], correct: 1, ar: 'بحلول 6 مساءً، ستكون أمي قد أعدّت العشاء.', exp: 'جاهزية العشاء قبل 6 مساءً.', vocab: ['cooked: أعدّت'] },
+
+        // Future Perfect Continuous (38-44)
+        { id: 38, category: 'Future Perfect Continuous', difficulty: 'متوسط', sentence: 'By retirement, they _____ for 70 years.', options: ['will be working', 'will have been working', 'work', 'will have worked'], correct: 1, ar: 'عند التقاعد، سيكونون قد عملوا لمدة 70 عاماً.', exp: 'تمرين الكتاب #3.', vocab: ['retirement: تقاعد'] },
+        { id: 39, category: 'Future Perfect Continuous', difficulty: 'متوسط', sentence: "Dad _____ meat for 10 years today.", options: ["won't be eating", "won't have been eating", "doesn't eat", "won't eat"], correct: 1, ar: 'سيكون والدي قد امتنع عن اللحوم 10 سنوات اليوم.', exp: 'تمرين الكتاب #9.', vocab: ['meat: لحوم'] },
+        { id: 40, category: 'Future Perfect Continuous', difficulty: 'سهل', sentence: 'In June, I _____ here for one year.', options: ['will have been working', 'will work', 'am working', 'work'], correct: 0, ar: 'في يونيو، سأكون قد عملت هنا سنة كاملة.', exp: 'نقطة مستقبلية + مدة for.', vocab: ['one year: سنة كاملة'] },
+        { id: 41, category: 'Future Perfect Continuous', difficulty: 'متوسط', sentence: 'By midnight, they _____ for six hours.', options: ['will be playing', 'will have been playing', 'play', 'played'], correct: 1, ar: 'بحلول منتصف الليل، سيكونون قد لعبوا ست ساعات.', exp: 'مدة متواصلة حتى وقت محدد.', vocab: ['six hours: ست ساعات'] },
+        { id: 42, category: 'Future Perfect Continuous', difficulty: 'متقدم', sentence: 'By June, we _____ English for five months.', options: ['will have been studying', 'will be studying', 'study', 'will study'], correct: 0, ar: 'بحلول يونيو، سنكون قد درسنا الإنجليزية 5 أشهر.', exp: 'استمرار المدة حتى نقطة مستقبلية.', vocab: ['five months: خمسة أشهر'] },
+        { id: 43, category: 'Future Perfect Continuous', difficulty: 'متقدم', sentence: 'How long _____ you _____ when you graduate?', options: ['will / be studying', 'will / have been studying', 'do / study', 'are / studying'], correct: 1, ar: 'كم ستكون مدة دراستك عند التخرج؟', exp: 'سؤال عن مدة التراكم حتى التخرج.', vocab: ['graduate: يتخرج'] },
+        { id: 44, category: 'Future Perfect Continuous', difficulty: 'متوسط', sentence: 'At 5 p.m., Sarah _____ for 40 minutes.', options: ['will be waiting', 'will have been waiting', 'waits', 'will wait'], correct: 1, ar: 'عند 5 مساءً، ستكون سارة قد انتظرت 40 دقيقة.', exp: 'مدة الانتظار حتى الساعة 5.', vocab: ['waiting: تنتظر'] },
+
+        // Passive & Stative (45-50)
+        { id: 45, category: 'Passive & Stative', difficulty: 'متقدم', sentence: 'Tablets _____ replaced by smartwatches.', options: ['will be', 'will have been', 'will have', 'are being'], correct: 1, ar: 'سيكون قد تم استبدال الأجهزة اللوحية بالساعات الذكية.', exp: 'تمرين الكتاب #2: مبني للمجهول تام.', vocab: ['replaced: تم استبدالها'] },
+        { id: 46, category: 'Passive & Stative', difficulty: 'متقدم', sentence: 'By 2050, software _____ able to predict jams.', options: ['will be', 'will have been', 'will have been being', 'is being'], correct: 1, ar: 'بحلول 2050، ستكون البرمجيات قادرة على التنبؤ.', exp: 'تمرين الكتاب #1.', vocab: ['software: برمجيات'] },
+        { id: 47, category: 'Passive & Stative', difficulty: 'متقدم', sentence: 'We _____ this laptop for four years this year.', options: ['will have had', 'will have been having', 'have', 'are having'], correct: 0, ar: 'سيكون قد مرّ على امتلاكنا للجهاز 4 سنوات.', exp: 'تمرين الكتاب #8: فعل حالة.', vocab: ['laptop: حاسوب محمول'] },
+        { id: 48, category: 'Passive & Stative', difficulty: 'متقدم', sentence: 'By tomorrow, all papers _____ marked.', options: ['will mark', 'will be marked', 'will have been marked', 'will have marked'], correct: 2, ar: 'بحلول الغد، سيكون قد تم تصحيح جميع الأوراق.', exp: 'مبني للمجهول مستقبل تام.', vocab: ['marked: مصححة'] },
+        { id: 49, category: 'Passive & Stative', difficulty: 'متقدم', sentence: 'Next month, they _____ each other for 10 years.', options: ['will have been knowing', 'will have known', 'will know', 'are knowing'], correct: 1, ar: 'الشهر القادم، سيكونون قد عرفوا بعضهم 10 سنوات.', exp: 'know فعل حالة لا يقبل ing.', vocab: ['each other: بعضهما'] },
+        { id: 50, category: 'Passive & Stative', difficulty: 'متقدم', sentence: 'Millions of EVs _____ by 2040.', options: ['will have sold', 'will have been sold', 'will be selling', 'sell'], correct: 1, ar: 'سيكون قد تم بيع الملايين بحلول 2040.', exp: 'مبني للمجهول مستقبل تام.', vocab: ['worldwide: حول العالم'] },
+      ];
+
+      // Vocabulary Bank
+      const vocabBank = [
+        { word: 'predict', meaning: 'يتنبأ بـ', ipa: '/prɪˈdɪkt/', ex: 'Software will predict traffic jams.', ar: 'البرمجيات ستتنبأ بالأزمات المرورية.' },
+        { word: 'traffic jams', meaning: 'أزمات مرورية', ipa: '/ˈtræf.ɪk dʒæmz/', ex: 'Traffic jams delay commuters.', ar: 'الأزمات المرورية تؤخر المتنقلين.' },
+        { word: 'smartwatches', meaning: 'ساعات ذكية', ipa: '/ˈsmɑːt.wɒtʃ.ɪz/', ex: 'Smartwatches track health.', ar: 'الساعات الذكية تراقب الصحة.' },
+        { word: 'retire', meaning: 'يتقاعد', ipa: '/rɪˈtaɪər/', ex: 'People retire later today.', ar: 'يتقاعد الناس لاحقاً اليوم.' },
+        { word: 'recognize', meaning: 'يتعرف على', ipa: '/ˈrek.əɡ.naɪz/', ex: 'Cameras recognize faces.', ar: 'الكاميرات تتعرف على الوجوه.' },
+        { word: 'decades', meaning: 'عقود (10 سنوات)', ipa: '/ˈdek.eɪdz/', ex: 'In a few decades, cities change.', ar: 'في غضون عقود، تتغير المدن.' },
+        { word: 'essay', meaning: 'مقال', ipa: '/ˈes.eɪ/', ex: 'Finish the essay by Friday.', ar: 'أنهِ المقال بحلول الجمعة.' },
+        { word: 'driverless', meaning: 'ذاتية القيادة', ipa: '/ˈdraɪ.və.ləs/', ex: 'Driverless cars are advancing.', ar: 'السيارات ذاتية القيادة تتقدم.' },
+        { word: 'immensely', meaning: 'بشكل هائل', ipa: '/ɪˈmen.sli/', ex: 'It became immensely popular.', ar: 'أصبح شائعاً بشكل هائل.' },
+        { word: 'probable', meaning: 'محتمل', ipa: '/ˈprɒb.ə.bəl/', ex: 'It is probable we will win.', ar: 'من المحتمل أن نفوز.' },
+        { word: 'hand in', meaning: 'يسلّم (واجب/بحث)', ipa: '/hænd ɪn/', ex: 'Hand in your homework.', ar: 'سلّم واجبك المنزلي.' },
+        { word: 'exist', meaning: 'يوجد / يبقى', ipa: '/ɪɡˈzɪst/', ex: 'Old devices may not exist.', ar: 'قد لا تبقى الأجهزة القديمة.' },
+      ];
+
+      const letters = ['A', 'B', 'C', 'D'];
+      const tenseFilters = [
+        { id: 'all', label: 'الكل (50)' },
+        { id: 'Present Simple', label: 'Present Simple' },
+        { id: 'Present Continuous', label: 'Present Continuous' },
+        { id: 'Will & Going to', label: 'Will & Going to' },
+        { id: 'Future Continuous', label: 'Future Continuous' },
+        { id: 'Future Perfect', label: 'Future Perfect' },
+        { id: 'Future Perfect Continuous', label: 'Future Perfect Continuous' },
+        { id: 'Passive & Stative', label: 'Passive & Stative' },
+      ];
+      const diffFilters = ['all', 'سهل', 'متوسط', 'متقدم'];
+
+      // State
+      let activeTab = 'grammar';
+      let selectedTense = 'all';
+      let selectedDiff = 'all';
+      let filteredQuiz = [...quizQuestions];
+      let quizIdx = 0;
+      let quizAnswered = false;
+      let score = { correct: 0, wrong: 0 };
+
+      // Render Grammar
+      function renderGrammar() {
+        const grid = document.getElementById('grammarCardsGrid');
+        const tbody = document.getElementById('quickRefBody');
+        if (!grid || !tbody) return;
+
+        grid.innerHTML = tensesData.map((t, i) => `
+          <article class="luxury-card rounded-3xl p-5 sm:p-6 space-y-3.5">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="text-xs font-extrabold text-pink-600">الزمن ${i + 1} من 7</span>
+                <h4 class="text-lg font-black text-rose-950">${t.ar}</h4>
+                <p class="font-en text-xs font-bold text-rose-500">${t.name}</p>
+              </div>
+              <span class="font-formula text-xs px-3 py-1 rounded-full bg-pink-50 border border-pink-200 text-rose-700 font-bold">${t.aff}</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="p-2.5 rounded-xl bg-pink-50/70 border border-pink-100">
+                <span class="font-bold text-rose-700">نفي:</span> <span class="font-formula text-rose-950">${t.neg}</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-pink-50/70 border border-pink-100">
+                <span class="font-bold text-rose-700">سؤال:</span> <span class="font-formula text-rose-950">${t.q}</span>
+              </div>
+            </div>
+            <p class="text-sm text-rose-950 leading-relaxed"><strong>الاستخدام:</strong> ${t.usage}</p>
+            <p class="text-xs text-pink-700 font-semibold"><strong>الدلائل:</strong> <span class="font-en">${t.markers}</span></p>
+            <div class="p-3.5 rounded-2xl bg-rose-50/70 border border-rose-100 space-y-1">
+              <p class="font-en text-sm font-bold text-rose-950">${t.example}</p>
+              <p class="text-xs text-rose-700">${t.exampleAr}</p>
+            </div>
+          </article>
+        `).join('');
+
+        tbody.innerHTML = tensesData.map((t) => `
+          <tr>
+            <td class="p-3 font-bold">${t.ar} <span class="font-en text-xs text-pink-600">(${t.name})</span></td>
+            <td class="p-3 font-formula text-rose-700 font-bold">${t.aff}</td>
+            <td class="p-3 font-en text-xs text-rose-900">${t.markers}</td>
+          </tr>
+        `).join('');
+      }
+
+      // Render Textbook Exercises
+      function renderExercises(revealAll = false) {
+        const grid = document.getElementById('exercisesGrid');
+        if (!grid) return;
+
+        grid.innerHTML = textbookItems.map((item) => `
+          <article class="luxury-card rounded-3xl p-5 sm:p-6 space-y-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-pink-100 text-rose-700 text-xs font-extrabold">تمرين الكتاب #${item.id}</span>
+              <button type="button" data-ex-toggle="${item.id}" class="px-4 py-1.5 rounded-xl bg-gradient-to-l from-pink-500 to-rose-600 text-white text-xs font-bold transition">
+                ${revealAll ? 'إخفاء الحل' : 'إظهار الحل والشرح'}
+              </button>
+            </div>
+            <p class="font-en text-base sm:text-lg font-bold text-rose-950 leading-relaxed text-left">${item.prompt}</p>
+            <div id="ex-body-${item.id}" class="${revealAll ? '' : 'hidden'} space-y-2.5 pt-3 border-t border-pink-100 animate-reveal">
+              <div class="flex flex-wrap items-center gap-2 text-sm">
+                <span class="font-bold text-emerald-700">✅ الإجابة الصحيحة:</span>
+                <span class="font-formula px-3 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold">${item.chosen}</span>
+                <span class="text-xs text-rose-500">(استبعدنا: <span class="font-formula">${item.rejected}</span>)</span>
+              </div>
+              <p class="text-sm font-semibold text-rose-950"><strong>🌐 الترجمة:</strong> ${item.ar}</p>
+              <p class="text-sm text-rose-900"><strong>💡 لماذا اخترناها؟</strong> ${item.whyChosen}</p>
+              <p class="text-sm text-rose-800"><strong>🚫 لماذا استبعدنا الأخرى؟</strong> ${item.whyRejected}</p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${item.vocab.map((v) => `<span class="px-2.5 py-1 rounded-lg bg-pink-50 border border-pink-200 text-xs font-bold text-rose-800">${v}</span>`).join('')}
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('[data-ex-toggle]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-ex-toggle');
+            const body = document.getElementById(`ex-body-${id}`);
+            if (!body) return;
+            const isHidden = body.classList.toggle('hidden');
+            btn.textContent = isHidden ? 'إظهار الحل والشرح' : 'إخفاء الحل';
+          });
+        });
+      }
+
+      // Tabs
+      function switchTab(tab) {
+        activeTab = tab;
+        ['grammar', 'exercises', 'quiz', 'vocab'].forEach((t) => {
+          const panel = document.getElementById(`panel-${t}`);
+          const btn = document.getElementById(`tab-${t}`);
+          if (panel) panel.classList.toggle('hidden', t !== tab);
+          if (btn) {
+            btn.className = t === tab
+              ? 'tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 bg-gradient-to-l from-pink-500 to-rose-600 text-white shadow-md shadow-pink-500/25'
+              : 'tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 text-rose-700 hover:bg-white/70';
+          }
+        });
+      }
+
+      // Quiz
+      function renderQuizFilters() {
+        const tWrap = document.getElementById('tenseFilterPills');
+        const dWrap = document.getElementById('difficultyFilterPills');
+        if (tWrap) {
+          tWrap.innerHTML = tenseFilters.map((f) => {
+            const active = selectedTense === f.id;
+            return `<button type="button" data-tense="${f.id}" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${active ? 'bg-gradient-to-l from-pink-500 to-rose-600 text-white border-transparent' : 'bg-white text-rose-700 border-pink-200 hover:bg-pink-50'}">${f.label}</button>`;
+          }).join('');
+          tWrap.querySelectorAll('[data-tense]').forEach((b) => b.addEventListener('click', () => {
+            selectedTense = b.getAttribute('data-tense');
+            applyFilters();
+          }));
+        }
+        if (dWrap) {
+          dWrap.innerHTML = diffFilters.map((d) => {
+            const active = selectedDiff === d;
+            const label = d === 'all' ? 'الكل' : d;
+            return `<button type="button" data-diff="${d}" class="px-3 py-1 rounded-full text-xs font-bold border transition ${active ? 'bg-rose-600 text-white border-transparent' : 'bg-pink-50 text-rose-600 border-pink-200 hover:bg-pink-100'}">${label}</button>`;
+          }).join('');
+          dWrap.querySelectorAll('[data-diff]').forEach((b) => b.addEventListener('click', () => {
+            selectedDiff = b.getAttribute('data-diff');
+            applyFilters();
+          }));
+        }
+      }
+
+      function updateQuizStats() {
+        const total = filteredQuiz.length;
+        const done = score.correct + score.wrong;
+        const rem = Math.max(0, total - done);
+        const pct = total ? Math.round((done / total) * 100) : 0;
+
+        const cEl = document.getElementById('scoreCorrect');
+        const wEl = document.getElementById('scoreWrong');
+        const rEl = document.getElementById('scoreRemaining');
+        const pTxt = document.getElementById('progressText');
+        const pPct = document.getElementById('progressPercent');
+        const pBar = document.getElementById('progressBar');
+
+        if (cEl) cEl.textContent = String(score.correct);
+        if (wEl) wEl.textContent = String(score.wrong);
+        if (rEl) rEl.textContent = String(rem);
+        if (pTxt) pTxt.textContent = total ? `السؤال ${Math.min(quizIdx + 1, total)} من ${total}` : 'لا توجد أسئلة';
+        if (pPct) pPct.textContent = `${pct}%`;
+        if (pBar) pBar.style.width = `${pct}%`;
+      }
+
+      function renderQuestion() {
+        const card = document.getElementById('quizCardContainer');
+        const sum = document.getElementById('quizSummaryContainer');
+        if (!card || !sum) return;
+
+        sum.classList.add('hidden');
+        card.classList.remove('hidden');
+        quizAnswered = false;
+
+        if (!filteredQuiz.length) {
+          card.innerHTML = `<div class="text-center py-8 space-y-3"><p class="font-bold text-rose-700">لا توجد أسئلة مطابقة لهذا الفلتر.</p><button type="button" id="resetFilterEmpty" class="px-5 py-2 rounded-xl bg-rose-600 text-white text-sm font-bold">عرض الكل (50)</button></div>`;
+          const btn = document.getElementById('resetFilterEmpty');
+          if (btn) btn.addEventListener('click', () => { selectedTense = 'all'; selectedDiff = 'all'; applyFilters(); });
+          return;
+        }
+
+        const q = filteredQuiz[quizIdx];
+        const formatted = q.sentence.replace('_____', '<span id="quizBlank" class="inline-block min-w-[96px] border-b-2 border-dashed border-pink-500 text-pink-600 text-center px-2 mx-1">_____</span>');
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-pink-100 text-rose-700 text-xs font-bold">سؤال ${quizIdx + 1} / ${filteredQuiz.length}</span>
+              <span class="px-3 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-700 text-xs font-bold font-en">${q.category}</span>
+              <span class="px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">${q.difficulty}</span>
+            </div>
+            <span class="text-xs font-en font-bold text-pink-400">#${q.id}</span>
+          </div>
+          <div class="p-5 rounded-2xl bg-pink-50/70 border border-pink-200">
+            <p class="font-en text-lg sm:text-2xl font-bold text-rose-950 text-left">${formatted}</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${q.options.map((opt, idx) => `
+              <button type="button" data-opt="${idx}" class="p-4 rounded-2xl border-2 border-pink-200 bg-white hover:border-pink-500 transition text-left font-en font-bold text-sm sm:text-base text-rose-950 flex items-center justify-between gap-3">
+                <span>${opt}</span>
+                <span class="w-8 h-8 rounded-full bg-pink-50 border border-pink-300 flex items-center justify-center text-xs font-extrabold text-rose-600 shrink-0">${letters[idx]}</span>
+              </button>
+            `).join('')}
+          </div>
+          <div id="quizFeedback" class="hidden rounded-2xl p-5 border space-y-2 animate-reveal"></div>
+          <div id="quizNextWrap" class="hidden flex justify-end">
+            <button type="button" id="quizNextBtn" class="px-6 py-3 rounded-xl bg-gradient-to-l from-pink-500 to-rose-600 text-white font-bold text-sm sm:text-base shadow-lg">
+              ${quizIdx + 1 < filteredQuiz.length ? 'السؤال التالي ←' : 'عرض النتيجة ←'}
+            </button>
+          </div>
+        `;
+
+        card.querySelectorAll('[data-opt]').forEach((btn) => {
+          btn.addEventListener('click', () => handleOptionClick(Number(btn.getAttribute('data-opt'))));
+        });
+      }
+
+      function handleOptionClick(idx) {
+        if (quizAnswered) return;
+        quizAnswered = true;
+        const q = filteredQuiz[quizIdx];
+        const isCorrect = idx === q.correct;
+
+        const blank = document.getElementById('quizBlank');
+        if (blank) {
+          blank.textContent = q.options[q.correct];
+          blank.className = `inline-block px-2 mx-1 border-b-2 font-extrabold ${isCorrect ? 'border-emerald-500 text-emerald-600' : 'border-rose-500 text-rose-600'}`;
+        }
+
+        const card = document.getElementById('quizCardContainer');
+        if (card) {
+          card.querySelectorAll('[data-opt]').forEach((btn, i) => {
+            btn.disabled = true;
+            if (i === q.correct) {
+              btn.className = 'p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 text-left font-en font-bold text-sm sm:text-base flex items-center justify-between gap-3';
+            } else if (i === idx) {
+              btn.className = 'p-4 rounded-2xl border-2 border-rose-500 bg-rose-50 text-rose-800 text-left font-en font-bold text-sm sm:text-base flex items-center justify-between gap-3';
+            } else {
+              btn.className = 'p-4 rounded-2xl border-2 border-pink-100 opacity-50 text-left font-en font-bold text-sm sm:text-base flex items-center justify-between gap-3';
+            }
+          });
+        }
+
+        if (isCorrect) score.correct++; else score.wrong++;
+        updateQuizStats();
+
+        const fb = document.getElementById('quizFeedback');
+        if (fb) {
+          fb.classList.remove('hidden');
+          fb.className = `rounded-2xl p-5 border space-y-2 animate-reveal ${isCorrect ? 'bg-emerald-50 border-emerald-200' : 'bg-rose-50 border-rose-200'}`;
+          fb.innerHTML = `
+            <p class="font-extrabold text-sm sm:text-base ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}">
+              ${isCorrect ? '✅ إجابة صحيحة!' : `❌ خطأ — الصحيح: <span class="font-en">${q.options[q.correct]} (${letters[q.correct]})</span>`}
+            </p>
+            <p class="text-sm text-rose-950"><strong>🌐 الترجمة:</strong> ${q.ar}</p>
+            <p class="text-sm text-rose-900"><strong>💡 الشرح:</strong> ${q.exp}</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              ${q.vocab.map((v) => `<span class="px-2.5 py-1 rounded-lg bg-white border border-pink-200 text-xs font-bold text-rose-800">${v}</span>`).join('')}
+            </div>
+          `;
+        }
+
+        const nextWrap = document.getElementById('quizNextWrap');
+        const nextBtn = document.getElementById('quizNextBtn');
+        if (nextWrap) nextWrap.classList.remove('hidden');
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            if (quizIdx + 1 < filteredQuiz.length) {
+              quizIdx++;
+              updateQuizStats();
+              renderQuestion();
+            } else {
+              showSummary();
+            }
+          });
+        }
+      }
+
+      function showSummary() {
+        const card = document.getElementById('quizCardContainer');
+        const sum = document.getElementById('quizSummaryContainer');
+        if (!card || !sum) return;
+        card.classList.add('hidden');
+        sum.classList.remove('hidden');
+        const total = filteredQuiz.length;
+        const pct = total ? Math.round((score.correct / total) * 100) : 0;
+        sum.innerHTML = `
+          <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center text-white text-3xl font-black font-en shadow-xl">${pct}%</div>
+          <h3 class="text-2xl font-black text-rose-950">أحسنتِ يا لين! 💗</h3>
+          <p class="text-base font-bold text-rose-700">نتيجتك: <span class="font-en text-emerald-600">${score.correct}</span> من <span class="font-en">${total}</span></p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button type="button" id="summaryCopyBtn" class="px-6 py-3 rounded-xl bg-gradient-to-l from-pink-500 to-rose-600 text-white font-bold text-sm">📋 نسخ النتيجة</button>
+            <button type="button" id="summaryRetryBtn" class="px-6 py-3 rounded-xl bg-pink-100 text-rose-700 font-bold text-sm">إعادة الاختبار ↺</button>
+          </div>
+        `;
+        const cBtn = document.getElementById('summaryCopyBtn');
+        const rBtn = document.getElementById('summaryRetryBtn');
+        if (cBtn) cBtn.addEventListener('click', copyScore);
+        if (rBtn) rBtn.addEventListener('click', applyFilters);
+      }
+
+      function applyFilters() {
+        filteredQuiz = quizQuestions.filter((q) => {
+          const okT = selectedTense === 'all' || q.category === selectedTense;
+          const okD = selectedDiff === 'all' || q.difficulty === selectedDiff;
+          return okT && okD;
+        });
+        quizIdx = 0;
+        score = { correct: 0, wrong: 0 };
+        renderQuizFilters();
+        updateQuizStats();
+        renderQuestion();
+      }
+
+      function copyScore() {
+        const total = filteredQuiz.length;
+        const pct = total ? Math.round((score.correct / total) * 100) : 0;
+        copyToClipboard(`نتيجتي في اختبار أزمنة المستقبل (50 سؤال): ${score.correct}/${total} (${pct}%) 💗`, 'تم نسخ النتيجة!');
+      }
+
+      // Vocab
+      function renderVocab() {
+        const grid = document.getElementById('vocabGrid');
+        const input = document.getElementById('vocabSearch');
+        if (!grid) return;
+        const term = (input ? input.value : '').trim().toLowerCase();
+        const list = vocabBank.filter((v) =>
+          v.word.toLowerCase().includes(term) || v.meaning.toLowerCase().includes(term) || v.ipa.toLowerCase().includes(term)
+        );
+        grid.innerHTML = list.length ? list.map((v) => `
+          <article class="luxury-card rounded-2xl p-5 space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <h4 class="font-en text-lg font-extrabold text-rose-600">${v.word}</h4>
+              <span class="font-en text-xs px-2.5 py-0.5 rounded-full bg-pink-50 border border-pink-200 text-pink-700">${v.ipa}</span>
+            </div>
+            <p class="text-base font-bold text-rose-950">${v.meaning}</p>
+            <div class="p-3 rounded-xl bg-pink-50/70 border border-pink-100 space-y-0.5">
+              <p class="font-en text-xs font-bold text-rose-900">${v.ex}</p>
+              <p class="text-xs text-rose-600">${v.ar}</p>
+            </div>
+          </article>
+        `).join('') : `<div class="col-span-full text-center py-8 text-rose-500 font-bold">لا توجد كلمات مطابقة.</div>`;
+      }
+
+      // Floating Hearts
+      function spawnHearts(count = 10) {
+        const emojis = ['💗', '💖', '🌸', '💕'];
+        for (let i = 0; i < count; i++) {
+          const el = document.createElement('span');
+          el.className = 'floating-heart text-2xl';
+          el.textContent = emojis[i % emojis.length];
+          el.style.left = `${8 + Math.random() * 84}vw`;
+          el.style.animationDelay = `${i * 0.09}s`;
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 3200);
+        }
+      }
+
+      // Init
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.tab-btn').forEach((btn) => {
+          btn.addEventListener('click', () => switchTab(btn.getAttribute('data-tab') || 'grammar'));
+        });
+
+        const goEx = document.getElementById('goToExercisesBtn');
+        if (goEx) goEx.addEventListener('click', () => switchTab('exercises'));
+
+        const revealAll = document.getElementById('revealAllBtn');
+        let allRevealed = false;
+        if (revealAll) {
+          revealAll.addEventListener('click', () => {
+            allRevealed = !allRevealed;
+            renderExercises(allRevealed);
+            revealAll.textContent = allRevealed ? 'إخفاء جميع الحلول 🙈' : 'إظهار جميع الحلول 👁️';
+          });
+        }
+
+        const loveBtn = document.getElementById('toggleLoveBtn');
+        const loveNote = document.getElementById('extraLoveNote');
+        const loveTxt = document.getElementById('loveNoteBtnText');
+        if (loveBtn && loveNote && loveTxt) {
+          loveBtn.addEventListener('click', () => {
+            const hidden = loveNote.classList.toggle('hidden');
+            loveTxt.textContent = hidden ? 'افتحي رسالة حب' : 'إخفاء الرسالة';
+          });
+        }
+
+        const heartsBtn = document.getElementById('heartsBtn');
+        if (heartsBtn) heartsBtn.addEventListener('click', () => spawnHearts(12));
+
+        const shareBtn = document.getElementById('shareSiteBtn');
+        if (shareBtn) shareBtn.addEventListener('click', () => copyToClipboard(window.location.href || 'أزمنة المستقبل — Future Tenses Master', 'تم نسخ رابط المشاركة!'));
+
+        const copyScoreBtn = document.getElementById('copyScoreBtn');
+        if (copyScoreBtn) copyScoreBtn.addEventListener('click', copyScore);
+
+        const resetQuizBtn = document.getElementById('resetQuizBtn');
+        if (resetQuizBtn) resetQuizBtn.addEventListener('click', applyFilters);
+
+        const vocabSearch = document.getElementById('vocabSearch');
+        if (vocabSearch) vocabSearch.addEventListener('input', renderVocab);
+
+        renderGrammar();
+        renderExercises(false);
+        applyFilters();
+        renderVocab();
+        switchTab('grammar');
+      });
+    })();
+  </script>
+</body>
+</html>
